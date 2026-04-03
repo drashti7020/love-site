@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#ff9a9e,#fad0c4);color:#333;overflow-x:hidden;}
+.nav{position:fixed;width:100%;top:0;background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);padding:10px;text-align:center;}
+.nav button{margin:5px;padding:8px 14px;border:none;border-radius:20px;background:#ff4d6d;color:white;font-size:14px;cursor:pointer;}
+.page{display:none;padding:80px 20px;min-height:100vh;}
+.active{display:block;}
+.card{max-width:500px;margin:auto;padding:20px;border-radius:20px;background:rgba(255,255,255,0.3);backdrop-filter:blur(15px);box-shadow:0 10px 30px rgba(0,0,0,0.1);text-align:center;animation:fade 1s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+.pull-container{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}
+.pull-box{width:45%;background:rgba(255,255,255,0.4);padding:12px;border-radius:15px;cursor:pointer;transition:0.3s;}
+.pull-box:hover{transform:scale(1.05);}
+.hidden{display:none;margin-top:8px;color:#e60039;}
+.proposal{font-size:20px;margin:20px 0;color:#e60039;}
+.yes-btn{background:#28a745;padding:10px 20px;border-radius:20px;color:white;cursor:pointer;}
+.no-btn{background:gray;padding:10px 20px;border-radius:20px;color:white;position:relative;cursor:pointer;}
+.heart{position:fixed;bottom:-10px;font-size:20px;animation:float 5s linear infinite;}
+@keyframes float{to{transform:translateY(-100vh);}}
+.typing{border-right:3px solid #ff4d6d;display:inline;}
+@keyframes blink{0%,100%{border-color:transparent;}50%{border-color:#ff4d6d;}}
+.typing::after{content:'';animation:blink 1s infinite;}
+.gallery img{width:100%;margin-top:10px;border-radius:15px;transition:0.3s;}
+.gallery img:hover{transform:scale(1.05);}
+.name-animate{display:inline-block;color:#ff0066;font-weight:700;font-size:28px;}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.memory-grid img{width:100%;height:200px;object-fit:cover;border-radius:15px;transition:0.3s;}
+.memory-grid img:hover{transform:scale(1.05);}
+</style>
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_115b9bcefd.mp3">
+</audio>
+
+<script>
+let played=false;
+document.addEventListener("click",()=>{if(!played){document.getElementById("bgMusic").play();played=true;}});
+</script>
+
+<div class="nav">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('notes')">Our Sweet Stories 💌</button>
+<button onclick="showPage('memories')">Memories</button>
+<button onclick="showPage('proposal')">Proposal</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="page active">
+<div class="card">
+<h1 class="name-animate"></h1>
+<p id="introText"></p>
+
+<h3 style="margin-top:15px;">You are my today, tomorrow & forever 💞</h3>
+
+<h2💞 style="margin-top:15px;">I LOVE YOU SO MUCH💞</h2>
+</div>
+</div>
+
+<!-- LOVE NOTES -->
+<div id="notes" class="page">
+<div class="card">
+<h2>💌 Tap & Feel our memories 💌</h2>
+<div>
+    <h1></h1>
+</div>
+<div class="pull-container">
+<div class="pull-box" onclick="toggle(this)">💖 <b> 21-12-2023</b><p class="hidden">aa divse apde animal movie jova gya hta cinezza ma ane tyare apde banne first time malya hta.❤️</p></div>
+<div class="pull-box" onclick="toggle(this)">💌 <b> 18-2-2024</b><p class="hidden"> tne yaad che aa date ae tu mama na ghare hto ane hu avi hti apdo plan hto fruit dish khava javano tyare apde bey malya hta pan have next time india avvi ne etle bey ne sathe fruit dish khava javanu chhe.💖</p></div>
+<div class="pull-box" onclick="toggle(this)">💘 <b>12-3-2024</b><p class="hidden"> aa divse apdde shaitan movie jova gya hta like horror type nu htu ane tane alas avti hti movie jovani.. joyu mne yaad chhe badhu✨</p></div>
+<div class="pull-box" onclick="toggle(this)">💕 <b>27-3-2024</b><p class="hidden">ane pachi finally tamara visa avi gya ane tamare javanu htu germany... tyare mota varccha cafe ma malya hta and tne mast drashti ae surprise pan apyu htu..</p></div>
+<div class="pull-box" onclick="toggle(this)">💓 <b>12-7-2025</b><p class="hidden">have aa divse ne to apde bhulvana j nathi kem k aa divse tane bov badha time pachi me joyo hto .. movie jovana plan thi malya pan movie j no jovanu❤️</p></div>
+<div class="pull-box" onclick="toggle(this)">🌹  <b>19-8-2025</b><p class="hidden">it is very special day for us... aa divs to tane k mane bhulase j ny aa divse apdde war2 movie jova gya hta pan story 2 mathi ek pan ne nathi khabr💞</p></div>
+</div>
+</div>
+</div>
+
+<!-- MEMORIES -->
+<div id="memories" class="page">
+<div class="card gallery">
+<h2>Our Memories 📸</h2>
+<div class="memory-grid">
+<img src="">
+<img src="https://i.imgur.com/5tj6S7Ol.jpg">
+<img src="https://i.imgur.com/9Xn4YcMl.jpg">
+<img src="https://i.imgur.com/8Km9tLL.jpg">
+<img src="https://i.imgur.com/5tj6S7Ol.jpg">
+<img src="https://i.imgur.com/9Xn4YcMl.jpg">
+</div>
+</div>
+</div>
+
+<!-- PROPOSAL -->
+<div id="proposal" class="page">
+<div class="card">
+<h2>A Question 💍</h2>
+<p class="proposal">
+Smit ❤️<br>
+Life ma ghana loko male chhe…<br>
+pan koi ek evu hoy chhe je badhu badli nakhe.<br>
+Tu mari life ma aavi ane badhu sundar thai gayu.<br><br>
+Na hu perfect chu, na apdi story perfect chhe…<br>
+Pan ek vaat pakki chhe —<br>
+Hu tane dil thi, sachha prem thi, ane lifetime mate prem karu chu ❤️<br><br>
+So aaje ek simple pan dil thi sawal…<br>
+👉 Shu tu mari sathe aagal ni puri life spend karish? 💍  
+</p>
+<button class="yes-btn" onclick="yesClick()">YES 💖</button> 
+<button class="no-btn" onclick="noClick()">NO 😢</button>
+<p id="answer"></p>
+</div>
+</div>
+
+<script>
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');}
+function toggle(el){el.querySelector("p").classList.toggle("hidden");}
+
+// YES & NO buttons
+function yesClick(){
+    document.getElementById("answer").innerHTML="💖 Yayyy!!! Forever mine ❤️🥹";
+    alert("You just made me the happiest person alive ❤️");
+    for(let i=0;i<40;i++){
+        let h=document.createElement("div");
+        h.className="heart";
+        h.innerHTML="💖";
+        h.style.left=Math.random()*100+"vw";
+        h.style.fontSize = (Math.random()*20+20)+"px";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(),5000);
+    }
+}
+function noClick(){
+    let btn=document.querySelector(".no-btn");
+    btn.innerHTML="Try Again 😜";
+    btn.style.position="absolute";
+    btn.style.top=Math.random()*80+"%";
+    btn.style.left=Math.random()*80+"%";
+}
+setInterval(()=>{
+    let h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="❤️";
+    h.style.left=Math.random()*100+"vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+},400);
+
+// Typing effect
+const text="Consider life to be a ship; then I would choose you as the anchor to my ship and hold me in place as you take me through this beautiful journey. ";
+let idx=0;
+function typeText(){if(idx<text.length){document.getElementById("introText").innerHTML+=text[idx];idx++;setTimeout(typeText,50);}}
+typeText();
+
+// Name animation
+const name="Smit ❤️";
+let nameIdx=0;
+function animateName(){if(nameIdx<name.length){document.querySelector(".name-animate").innerHTML+=name[nameIdx];nameIdx++;setTimeout(animateName,200);}}
+animateName();
+</script>
+
+</body>
+</html>
